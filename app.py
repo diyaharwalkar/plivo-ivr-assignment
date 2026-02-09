@@ -18,9 +18,9 @@ AUTH_TOKEN = "YOUR_PLIVO_AUTH_TOKEN"
 # =====================
 # PHONE NUMBERS
 # =====================
-PLIVO_NUMBER = "14692463987"
-USER_NUMBER = "918296069207"     # your number
-AGENT_NUMBER = "14692463990"     # placeholder agent
+PLIVO_NUMBER = "XXXXXXXXXX"
+USER_NUMBER = "91XXXXXXXXXX"     # your number
+AGENT_NUMBER = "XXXXXXXXXX"     # placeholder agent
 
 # =====================
 # NGROK URL
